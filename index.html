@@ -1,0 +1,7 @@
+# Extract index.html directly from TacticalLab_Pro_GitHub_Package.zip and save it as standalone index.html
+import zipfile
+
+with zipfile.ZipFile('TacticalLab_Pro_GitHub_Package.zip', 'r') as zip_ref:
+    zip_ref.extractall('.')
+
+print("Extracted index.html successfully!")
